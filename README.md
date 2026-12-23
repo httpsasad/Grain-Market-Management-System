@@ -6,9 +6,9 @@
 [![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.2%2B-orange.svg)](https://scikit-learn.org/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-38BDF8.svg)](https://tailwindcss.com/)
 
-A state-of-the-art, AI-powered ERP system designed specifically for **Galla Mandi (Grain Market) Commission Agents, Arhtis, and Grain Traders**. 
+An AI-assisted ERP system designed specifically for **Galla Mandi (Grain Market) Commission Agents, Arhtis, and Grain Traders**. 
 
-This system allows multiple shopkeepers to create their own accounts, manage their shop branding, and keep their financial records (Khata Ledger, Fasal Receivings, Sales, Settlements, Payments, and Reports) completely private and isolated.
+This system allows multiple shopkeepers to create their own accounts, manage their shop branding, and keep their financial records (Khata Ledger, Fasal Receivings, Sales, Settlements, Payments, and Reports) separated per shop account.
 
 ---
 
@@ -16,9 +16,9 @@ This system allows multiple shopkeepers to create their own accounts, manage the
 
 ### 🏢 1. Multi-User & Multi-Shop Platform (Multi-Tenancy)
 - **Shopkeeper Signup (`/signup`)**: Register a new shop account with Shop Name, Owner Name, Mobile Number, City, and Password.
-- **Shopkeeper Login (`/login`)**: Secure session-based authentication.
+- **Shopkeeper Login (`/login`)**: Session-based authentication.
 - **Custom Voucher Branding (`/profile`)**: Easily edit Shop Name, Malik Name, Mobile Number, and City which automatically print on customer thermal receipts and settlement slips.
-- **100% Data Isolation**: Complete privacy ensuring Shop A cannot see Shop B's parties, sales, ledger entries, or reports.
+- **Per-shop data separation**: records are scoped to the logged-in shop account, so Shop A does not see Shop B's parties, sales, ledger entries, or reports in normal use. This is application-level separation, not a security guarantee — review and harden before handling real financial data in production.
 
 ### 🌾 2. Fasal Receiving (Aamad Record)
 - Record incoming crops (Wheat, Chickpeas, Cotton, Rice, Maize, etc.) from farmers.
@@ -163,6 +163,13 @@ You can log in immediately with the pre-configured default demo account or regis
 | :--- | :--- | :--- | :--- |
 | **Demo Shopkeeper** | `shop1` | `password123` | Bismillah Grain Mandi Arhat |
 
+> ⚠️ **Security warning — change the default demo login on first use.**
+> The account above is a publicly documented demo/seed account. Do
+> **not** use it in production, do not deploy this app publicly with
+> that account enabled, and change its password (or delete/disable the
+> demo account and register your own shop) immediately after first
+> login. Anyone who can read this README knows those demo credentials.
+
 Or visit **`http://127.0.0.1:8000/signup`** to register your own shop!
 
 ---
@@ -182,3 +189,9 @@ python -m pytest
 Developed with ❤️ by **[Asad](https://github.com/httpsasad)**.
 
 If you find this project helpful, please give it a ⭐ star on GitHub!
+
+---
+
+## License
+
+MIT — see [LICENSE](LICENSE).
