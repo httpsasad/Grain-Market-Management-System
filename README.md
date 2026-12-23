@@ -56,6 +56,16 @@ This system allows multiple shopkeepers to create their own accounts, manage the
 
 ---
 
+## Screenshots
+
+> Running locally with a demo shop account and demo parties (fresh database, no transactions yet).
+
+![Galla Mandi dashboard with ML expected crop rates](screenshots/01-dashboard.png)
+![Farmer and buyer khata accounts](screenshots/02-parties.png)
+![Crop receiving (fasal aamad) entry form](screenshots/03-receiving.png)
+![Double-entry running khata ledger](screenshots/04-ledger.png)
+![Financial and sales reports](screenshots/05-reports.png)
+
 ## 🛠️ Technology Stack
 
 - **Backend Framework**: [FastAPI](https://fastapi.tiangolo.com/) (Async Python)
